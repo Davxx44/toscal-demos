@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Veterinaria Toscal Longuera · Tierklinik en Los Realejos</title>
+  <meta name="description" content="Clínica Veterinaria Toscal Longuera en Los Realejos, Tenerife. Más de 15 años cuidando a tus mascotas con cita previa, atención en español y alemán. Tel. 922 36 32 15.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F2A4D'/%3E%3Cpath d='M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7V6z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items">
+        <span class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="topbar.address">C. el Monturrio, 21, Bajo 2 · Longuera, Los Realejos</span>
+        </span>
+        <span class="topbar-item topbar-hide-sm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span data-i18n="topbar.hours">L–V 09:30–19:30 · Sáb 09:30–13:00 (Cita previa)</span>
+        </span>
+      </div>
+      <a class="topbar-phone" href="tel:+34922363215">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        <span>922 36 32 15</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-cross" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6v-6Z" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Clínica Veterinaria Toscal Longuera</span>
+          <span class="brand-sub" data-i18n="brand.sub">VETERINARIO · TIERKLINIK · LOS REALEJOS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-link active" href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a>
+        <a class="nav-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a class="nav-link" href="nosotros.html" data-i18n="nav.about">La Clínica</a>
+        <a class="nav-link" href="contacto.html" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Sprache">
+          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <a class="btn btn-primary btn-sm header-cta-desktop" href="contacto.html#cita" data-i18n="nav.cta">Pedir cita</a>
+        <button type="button" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" aria-label="Menú móvil">
+    <div class="drawer-header">
+      <span class="brand-name" style="font-size:1.15rem;">Toscal Longuera</span>
+      <button type="button" class="drawer-close" aria-label="Cerrar menú">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a class="nav-link active" href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a>
+      <a class="nav-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
+      <a class="nav-link" href="nosotros.html" data-i18n="nav.about">La Clínica</a>
+      <a class="nav-link" href="contacto.html" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="drawer-footer">
+      <a class="btn btn-primary" href="tel:+34922363215">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        <span>922 36 32 15</span>
+      </a>
+      <a class="btn btn-secondary" href="contacto.html#cita" data-i18n="nav.cta">Pedir cita</a>
+    </div>
+  </aside>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="stars" aria-hidden="true">★★★★☆</span>
+            <span data-i18n="home.badge">4,4 ★ · 159 reseñas en Google · +15 años en Longuera</span>
+          </div>
+          <h1 class="hero-title" data-i18n-html="home.h1">Tu mascota es un miembro más de la familia <em>y lo sabemos.</em></h1>
+          <p class="hero-subtitle" data-i18n="home.sub">Atención veterinaria cercana y de confianza en Toscal-Longuera (Los Realejos). Más de 15 años cuidando a perros y gatos en español y alemán, siempre con cita previa.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="tel:+34922363215">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+              <span data-i18n="home.cta.call">Llamar · 922 36 32 15</span>
+            </a>
+            <a class="btn btn-secondary" href="servicios.html">
+              <span data-i18n="home.cta.services">Ver servicios</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="hero-facts">
+            <span class="hero-fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="home.fact.appt">Atención con cita previa</span></span>
+            <span class="hero-fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="home.fact.access">Accesible en silla de ruedas</span></span>
+            <span class="hero-fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="home.fact.visa">Pago con Visa</span></span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame-main">
+            <div class="hero-frame-caption">
+              <span data-i18n="home.caption.facade">Nuestra clínica en C. el Monturrio, 21 · Longuera</span>
+              <strong data-i18n="home.caption.bilingual">Veterinario · Tierklinik</strong>
+            </div>
+            <img src="images/01-fachada-clinica.jpg" alt="Fachada real de Clínica Veterinaria Toscal Longuera con rótulos Tierklinik y Veterinario en C. el Monturrio, 21" width="1600" height="1200">
+          </div>
+
+          <div class="hero-frame-inset">
+            <img src="images/02-mascota-paciente.jpg" alt="Cachorro paciente de la Clínica Veterinaria Toscal Longuera descansando tranquilo en la clínica" width="1600" height="2133">
+            <span style="font-size:0.74rem;color:var(--ink-soft);display:block;padding-top:6px;line-height:1.35;" data-i18n="home.caption.puppy">Un pequeño paciente descansando en la clínica.</span>
+          </div>
+
+          <div class="hero-rating-card" aria-label="Valoración 4,4 de 5 en Google Maps con 159 reseñas">
+            <div class="hero-rating-score">4,4</div>
+            <div class="hero-rating-meta">
+              <strong data-i18n="home.rating.title">Google Maps</strong>
+              <span style="color:#F5C451;">★★★★☆</span><br>
+              <span data-i18n="home.rating.sub">159 reseñas verificadas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-strip" aria-label="Información rápida">
+      <div class="container">
+        <div class="info-strip-grid">
+          <div class="info-strip-item">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div>
+              <div class="info-label" data-i18n="strip.hours.label">Horario (cita previa)</div>
+              <div class="info-value" data-i18n="strip.hours.value">L–V 09:30–19:30 · Sáb 09:30–13:00</div>
+              <div class="info-note" data-i18n="strip.hours.note">Domingo cerrado · Se requiere cita</div>
+            </div>
+          </div>
+          <div class="info-strip-item">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div>
+              <div class="info-label" data-i18n="strip.addr.label">Ubicación</div>
+              <div class="info-value" data-i18n="strip.addr.value">C. el Monturrio, 21, Bajo 2</div>
+              <div class="info-note" data-i18n="strip.addr.note">38418 Longuera, Los Realejos · 9CXC+2J</div>
+            </div>
+          </div>
+          <div class="info-strip-item">
+            <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></div>
+            <div>
+              <div class="info-label" data-i18n="strip.contact.label">Teléfono y correo</div>
+              <div class="info-value"><a href="tel:+34922363215">922 36 32 15</a></div>
+              <div class="info-note" data-i18n="strip.contact.note">cvlonguera@gmail.com · Atención ES / DE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="home.services.eyebrow">Cuidado verificado</span></span>
+            <h2 class="section-heading" data-i18n="home.services.title">Criamos, alojamos y cuidamos</h2>
+            <p class="section-lead" data-i18n="home.services.lead">Todo lo que podáis necesitar para el bienestar diario de tu mascota, con tiempo y atención personalizada en cada visita.</p>
+          </div>
+          <a class="btn btn-secondary" href="servicios.html">
+            <span data-i18n="home.services.all">Ver todos los servicios</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v20M2 11h20"/><rect x="4" y="4" width="16" height="16" rx="4"/></svg>
+              </div>
+              <span class="service-tag" data-i18n="srv.consulta.tag">Cita previa</span>
+            </div>
+            <h3 data-i18n="srv.consulta.title">Consulta veterinaria</h3>
+            <p data-i18n="srv.consulta.desc">Valoración veterinaria cercana y sin prisas con cita previa, pensada para escuchar tus dudas, revisar a tu compañero y acompañarte con claridad y tranquilidad.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 7v5"/><path d="M9.5 9.5h5"/></svg>
+              </div>
+              <span class="service-tag" data-i18n="srv.cirugia.tag">Experiencia</span>
+            </div>
+            <h3 data-i18n="srv.cirugia.title">Cirugía y operaciones</h3>
+            <p data-i18n="srv.cirugia.desc">Intervenciones quirúrgicas veterinarias con el rigor y el cariño que avalan las familias que llevan más de 15 años confiándonos a sus animales.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></svg>
+              </div>
+              <span class="service-tag" data-i18n="srv.residencia.tag">Alojamiento</span>
+            </div>
+            <h3 data-i18n="srv.residencia.title">Residencia canina</h3>
+            <p data-i18n="srv.residencia.desc">Servicio de residencia canina para que tu perro esté atendido, seguro y acompañado en manos de un equipo veterinario cuando necesites ausentarte.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+              </div>
+              <span class="service-tag" data-i18n="srv.cria.tag">Bienestar</span>
+            </div>
+            <h3 data-i18n="srv.cria.title">Cría y cuidado de mascotas</h3>
+            <p data-i18n="srv.cria.desc">«Criamos, alojamos y cuidamos.» Acompañamiento cercano y cuidado dedicado en cada etapa de la vida de tu mascota.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container editorial-split">
+        <div class="editorial-photo-card">
+          <img src="images/02-mascota-paciente.jpg" alt="Cachorro de pastor alemán tumbado tranquilo en el suelo de Clínica Veterinaria Toscal Longuera" width="1600" height="2133" loading="lazy">
+          <div class="editorial-photo-caption">
+            <span data-i18n="home.caption.puppy">Un pequeño paciente descansando en la clínica.</span>
+            <strong>Longuera · Tenerife</strong>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="home.about.eyebrow">Más de 15 años en Toscal-Longuera</span></span>
+          <h2 class="section-heading" data-i18n="home.about.title">Un veterinario de toda la vida para las familias del norte de Tenerife</h2>
+          <p class="section-lead" data-i18n="home.about.p1">En Clínica Veterinaria Toscal Longuera creemos que la buena medicina veterinaria combina rigor profesional con una cercanía real. Las familias destacan el trato cálido de Isaías y del equipo, y la tranquilidad que transmiten incluso en momentos delicados.</p>
+
+          <div class="quote-callout">
+            <blockquote data-i18n="home.about.quote">«Tu mascota es un miembro más de la familia y lo sabemos.»</blockquote>
+            <cite data-i18n="home.about.cite">Clínica Veterinaria Toscal Longuera · Veterinario / Tierklinik</cite>
+          </div>
+
+          <div class="pillars-list">
+            <div class="pillar-item">
+              <strong data-i18n="home.about.pillar1.t">Trato bilingüe ES / DE</strong>
+              <span data-i18n="home.about.pillar1.d">Atendemos a familias locales y germanoparlantes en Los Realejos.</span>
+            </div>
+            <div class="pillar-item">
+              <strong data-i18n="home.about.pillar2.t">Totalmente accesible</strong>
+              <span data-i18n="home.about.pillar2.d">Entrada, aparcamiento y aseos adaptados para silla de ruedas.</span>
+            </div>
+          </div>
+
+          <a class="btn btn-primary" href="nosotros.html">
+            <span data-i18n="home.about.cta">Conocer la clínica</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="reviews.eyebrow">Reseñas verificadas en Google</span></span>
+            <h2 class="section-heading" data-i18n="reviews.title">Lo que dicen las familias que confían en nosotros</h2>
+            <p class="section-lead" data-i18n="reviews.lead">4,4 estrellas de media basadas en 159 opiniones reales en Google Maps.</p>
+          </div>
+          <span class="badge-pill" data-i18n="reviews.googleNote">Reseñas reales publicadas por clientes en Google Maps.</span>
+        </div>
+
+        <div class="reviews-layout">
+          <article class="review-featured">
+            <div class="review-meta">
+              <div>
+                <div class="review-author">María Noguera</div>
+                <div class="review-source">Google Maps</div>
+              </div>
+              <div class="review-stars" aria-label="5 estrellas">★★★★★</div>
+            </div>
+            <p class="review-text">«Llevé a mi perra a esta clínica cuando ya estaba enferma y después de haber recibido un diagnóstico equivocado en otro veterinario. Desde el primer momento, la trataron fenomenal y me transmitieron una tranquilidad y una confianza enormes.»</p>
+            <div class="owner-reply">
+              <div class="owner-reply-label" data-i18n="reviews.ownerReply">Respuesta de la clínica</div>
+              <p>«Gracias por tu valoración Maria, todavía recordamos a Pichi con mucha ternura, era un amor de perrita. Te mandamos un fuerte abrazo!»</p>
+            </div>
+          </article>
+
+          <div class="reviews-stack">
+            <article class="review-card">
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">Mónica Rodríguez</div>
+                  <div class="review-source">Google Maps</div>
+                </div>
+                <div class="review-stars" aria-label="5 estrellas">★★★★★</div>
+              </div>
+              <p class="review-text">«Son unos grandes profesionales y se nota que les encanta lo que hacen. Tratan a nuestros peludos con muchísimo cariño y se preocupan por ellos como si fueran suyos.»</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">Christine Garcia</div>
+                  <div class="review-source">Google</div>
+                </div>
+                <div class="review-stars" aria-label="5 estrellas">★★★★★</div>
+              </div>
+              <p class="review-text">«Nuestro veterinario de toda la vida. 200% recomendable. Hemos llevado a todos nuestros animales desde hace más de 15 años allí y lo seguiremos haciendo…»</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="reviews-mini-grid">
+          <article class="review-snippet">
+            <div class="review-stars" style="margin-bottom:8px;">★★★★★</div>
+            <p>«Precio muy profesional y razonable.»</p>
+            <strong class="review-author">N Garcia</strong>
+          </article>
+          <article class="review-snippet">
+            <div class="review-stars" style="margin-bottom:8px;">★★★★★</div>
+            <p>«Muy buenas prácticas veterinarias.»</p>
+            <strong class="review-author">Hans-Peter Schulze</strong>
+          </article>
+          <article class="review-snippet">
+            <div class="review-stars" style="margin-bottom:8px;">★★★★★</div>
+            <p>«Me encanta como atienden a mis consentidos con profesionalidad y cariño. Buen trato, cercano y sobre todo muy atentos y profesionales.»</p>
+            <strong class="review-author">Google Maps</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 data-i18n="cta.title">¿Necesitas pedir cita para tu compañero?</h2>
+            <p data-i18n="cta.sub">Llámanos al 922 36 32 15 o escríbenos a cvlonguera@gmail.com. Te atenderemos con cita previa de lunes a sábado.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn-light" href="tel:+34922363215">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+              <span data-i18n="cta.call">Llamar · 922 36 32 15</span>
+            </a>
+            <a class="btn btn-outline-light" href="contacto.html" data-i18n="cta.contact">Horarios y contacto</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-cross" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6v-6Z" fill="#FFFFFF"/></svg></span>
+            <span class="brand-text">
+              <span class="brand-name">Clínica Veterinaria Toscal Longuera</span>
+              <span class="brand-sub" data-i18n="brand.sub">VETERINARIO · TIERKLINIK · LOS REALEJOS</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-i18n="footer.desc">Más de 15 años cuidando a las mascotas de Toscal-Longuera y Los Realejos con profesionalidad, cariño y cita previa.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title" data-i18n="footer.nav">Navegación</h3>
+          <ul class="footer-list">
+            <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+            <li><a href="servicios.html" data-i18n="nav.services">Servicios</a></li>
+            <li><a href="nosotros.html" data-i18n="nav.about">La Clínica</a></li>
+            <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title" data-i18n="footer.hours">Horario</h3>
+          <ul class="footer-list">
+            <li data-i18n="footer.lv">Lunes a Viernes: 09:30 – 19:30</li>
+            <li data-i18n="footer.sat">Sábado: 09:30 – 13:00</li>
+            <li data-i18n="footer.sun">Domingo: Cerrado</li>
+            <li style="color:var(--beige);font-weight:600;" data-i18n="footer.appt">Atención con cita previa</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title" data-i18n="footer.contact">Contacto</h3>
+          <ul class="footer-list">
+            <li><a href="tel:+34922363215">Tel. 922 36 32 15</a></li>
+            <li><a href="mailto:cvlonguera@gmail.com">cvlonguera@gmail.com</a></li>
+            <li>C. el Monturrio, 21, Bajo 2<br>38418 Longuera, Los Realejos</li>
+            <li>Plus Code: 9CXC+2J Longuera</li>
+            <li><a href="https://www.facebook.com/clinicaveterinariatoscallonguera/" target="_blank" rel="noopener noreferrer">Facebook · Clínica Veterinaria Toscal-Longuera</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">© Clínica Veterinaria Toscal Longuera · Los Realejos, Tenerife</span>
+        <span data-i18n="footer.access">Entrada, aparcamiento y aseos accesibles · Pago con Visa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
